@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T07:01:59+00:00",
+  "checked_at_utc": "2026-11-29T06:32:33+00:00",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "upstream_repository": "blackmatrix7/ios_rule_script",
   "published_repository": "aohaha127/clash-party-rule-compiler",
@@ -7,7 +7,7 @@
   "rule_providers": 81,
   "source_directories": 79,
   "unique_rules": 240258,
-  "acl4ssr_commit": "384af1b35d29df946013cf8912db1c3e40935ce5",
+  "acl4ssr_commit": "079be51298965266e62a319d2f5770622314fc10",
   "acl4ssr_repository": "ACL4SSR/ACL4SSR",
   "variants": {
     "default": {

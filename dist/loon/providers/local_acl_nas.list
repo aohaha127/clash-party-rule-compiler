@@ -1,5 +1,5 @@
 # Derived from ACL4SSR/ACL4SSR; CC-BY-SA-4.0
-# Commit: 384af1b35d29df946013cf8912db1c3e40935ce5; source: Clash/Ruleset/NaSDDNS.list; curated and deduplicated
+# Commit: 079be51298965266e62a319d2f5770622314fc10; source: Clash/Ruleset/NaSDDNS.list; curated and deduplicated
 # Loon rule set; process rules omitted.
 DOMAIN-SUFFIX,tpddns.cn
 DOMAIN-SUFFIX,3322.org
