@@ -1802,6 +1802,7 @@
       "groups": 55,
       "providers": 81,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -10026,6 +10027,7 @@
       "groups": 55,
       "providers": 83,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -11948,6 +11950,7 @@
       "groups": 55,
       "providers": 84,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -20455,6 +20458,7 @@
       "groups": 55,
       "providers": 86,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"

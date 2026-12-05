@@ -10,7 +10,7 @@
       "providers": 80,
       "provider_rules": 240153,
       "omitted": {
-        "PROCESS-NAME": 105
+        "PROCESS-NAME": 106
       },
       "stash_non_hk": "Uses the Taiwan/Singapore/Japan/US/Korea region groups.",
       "loon_priority": "Loon local rules precede remote rules; domains precede IP rules."
@@ -20,7 +20,7 @@
       "providers": 82,
       "provider_rules": 288894,
       "omitted": {
-        "PROCESS-NAME": 105
+        "PROCESS-NAME": 106
       },
       "stash_non_hk": "Uses the Taiwan/Singapore/Japan/US/Korea region groups.",
       "loon_priority": "Loon local rules precede remote rules; domains precede IP rules."
@@ -30,7 +30,7 @@
       "providers": 82,
       "provider_rules": 240187,
       "omitted": {
-        "PROCESS-NAME": 110
+        "PROCESS-NAME": 111
       },
       "stash_non_hk": "Uses the Taiwan/Singapore/Japan/US/Korea region groups.",
       "loon_priority": "Loon local rules precede remote rules; domains precede IP rules."
@@ -40,7 +40,7 @@
       "providers": 84,
       "provider_rules": 288928,
       "omitted": {
-        "PROCESS-NAME": 110
+        "PROCESS-NAME": 111
       },
       "stash_non_hk": "Uses the Taiwan/Singapore/Japan/US/Korea region groups.",
       "loon_priority": "Loon local rules precede remote rules; domains precede IP rules."

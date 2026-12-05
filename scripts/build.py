@@ -241,7 +241,7 @@ def validate_override(override: dict, provider_files: dict[str, list[str]]) -> N
         kind, matcher, target = line.split(",", 2)
         if target not in known or (kind == "RULE-SET" and matcher not in override["rule-providers"]):
             raise ValueError(f"invalid rule reference: {line}")
-        if kind not in {"RULE-SET", "DOMAIN", "DOMAIN-SUFFIX"}:
+        if kind not in {"RULE-SET", "DOMAIN", "DOMAIN-SUFFIX", "PROCESS-NAME"}:
             raise ValueError(f"unsupported routing rule: {line}")
 
 

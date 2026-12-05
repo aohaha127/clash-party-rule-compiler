@@ -1267,6 +1267,7 @@ rule-providers:
     proxy: 节点选择
     interval: 86400
 rules:
+- PROCESS-NAME,DingTalk.exe,DIRECT
 - DOMAIN-SUFFIX,greasyfork.org,节点选择
 - RULE-SET,bm7_lan,DIRECT
 - DOMAIN,registry.npmjs.org,开发工具

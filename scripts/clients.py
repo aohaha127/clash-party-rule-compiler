@@ -125,6 +125,9 @@ def export_clients(repo: str) -> None:
             elif kind == "MATCH":
                 stash["rules"].append(line)
                 local_rules.append(f"FINAL,{matcher}")
+            elif kind == "PROCESS-NAME":
+                # iOS clients cannot route by Windows process name.
+                omitted[kind] += 1
             else:
                 stash["rules"].append(line)
                 local_rules.append(line)

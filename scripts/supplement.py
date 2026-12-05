@@ -13,6 +13,7 @@ from build import ROOT, canonical, domain_part, github_api, verified_blob, write
 from catalog import CATALOG
 
 REPO = "ACL4SSR/ACL4SSR"
+PROCESS_DIRECT_RULES = ["PROCESS-NAME,DingTalk.exe,DIRECT"]
 PROXY_BEFORE_LAN = "DOMAIN-SUFFIX,greasyfork.org,节点选择"
 INLINE_RULES = ["DOMAIN,registry.npmjs.org,开发工具", "DOMAIN,s.chmsrv.com,广告拦截"]
 SHARED_AI = {"auth0.com", "identrust.com", "intercom.io", "intercomcdn.com",
@@ -189,14 +190,14 @@ def augment(published_repo: str) -> None:
             config["rules"].append(f"RULE-SET,{published_name},{target}")
         # Check the explicit proxy exception before the LAN IP rule resolves it.
         config["rules"][1:1] = INLINE_RULES
-        config["rules"].insert(0, PROXY_BEFORE_LAN)
+        config["rules"][0:0] = [*PROCESS_DIRECT_RULES, PROXY_BEFORE_LAN]
         config["rules"].append("MATCH,漏网之鱼")
         write_yaml(ROOT / "dist" / filename, config,
                    "# Built with ChatGPT (Codex) for personal learning.\n"
                    "# Provider licenses and source provenance are recorded separately.\n")
         report["groups"] = len(config["proxy-groups"])
         report["providers"] = len(config["rule-providers"])
-        report["inline_rules"] = [PROXY_BEFORE_LAN, *INLINE_RULES]
+        report["inline_rules"] = [*PROCESS_DIRECT_RULES, PROXY_BEFORE_LAN, *INLINE_RULES]
         report["acl_providers"] = {name: len(payload) for name, _, payload in resolved if name.startswith("acl_")}
         variants[variant] = report
     metadata_path = ROOT / "dist" / "build-info.json"
