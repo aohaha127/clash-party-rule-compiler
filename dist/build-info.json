@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T00:31:37+00:00",
+  "checked_at_utc": "2026-12-05T01:51:36+00:00",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "upstream_repository": "blackmatrix7/ios_rule_script",
   "published_repository": "aohaha127/clash-party-rule-compiler",
@@ -7,7 +7,7 @@
   "rule_providers": 81,
   "source_directories": 79,
   "unique_rules": 240258,
-  "acl4ssr_commit": "079be51298965266e62a319d2f5770622314fc10",
+  "acl4ssr_commit": "c3df0d4673d8adf41aa911174332814b9dc73464",
   "acl4ssr_repository": "ACL4SSR/ACL4SSR",
   "variants": {
     "default": {
@@ -19,6 +19,7 @@
       "groups": 55,
       "providers": 81,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -39,6 +40,7 @@
       "groups": 55,
       "providers": 83,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -61,6 +63,7 @@
       "groups": 55,
       "providers": 84,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
@@ -84,6 +87,7 @@
       "groups": 55,
       "providers": 86,
       "inline_rules": [
+        "PROCESS-NAME,DingTalk.exe,DIRECT",
         "DOMAIN-SUFFIX,greasyfork.org,节点选择",
         "DOMAIN,registry.npmjs.org,开发工具",
         "DOMAIN,s.chmsrv.com,广告拦截"
