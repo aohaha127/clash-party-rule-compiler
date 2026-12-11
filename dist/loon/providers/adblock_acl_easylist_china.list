@@ -1,5 +1,5 @@
 # Derived from ACL4SSR/ACL4SSR; CC-BY-SA-4.0
-# Commit: c3df0d4673d8adf41aa911174332814b9dc73464; source: Clash/BanEasyListChina.list; curated and deduplicated
+# Commit: ecd741b702ad91225cd83303f6854cc1a43dc696; source: Clash/BanEasyListChina.list; curated and deduplicated
 # Loon rule set; process rules omitted.
 DOMAIN-SUFFIX,007bq3y7e5.com
 DOMAIN-SUFFIX,00k456wyh.com
