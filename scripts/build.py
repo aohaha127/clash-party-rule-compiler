@@ -32,6 +32,8 @@ UPSTREAM_BRANCH = "master"
 ICON_BASE = "https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color"
 USER_AGENT = "clash-party-rule-compiler/1.0"
 MAX_SOURCE_BYTES = 12_000_000
+NOTICE_FILTER = (r"剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|"
+                 r"订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告")
 
 
 def get_bytes(url: str, *, token: str | None = None, attempts: int = 4) -> bytes:
@@ -199,6 +201,10 @@ def base_groups() -> list[dict]:
                        "empty-fallback": "REJECT"})
     groups.append({"name": "漏网之鱼", "type": "select", "icon": icon("Final"),
                    "proxies": ["节点选择", "自动选择", "DIRECT", "手动切换"]})
+    for entry in groups:
+        if entry.get("include-all"):
+            existing = entry.get("exclude-filter", "").removeprefix("(?i)")
+            entry["exclude-filter"] = "(?i)" + "|".join(filter(None, [existing, NOTICE_FILTER]))
     return groups
 
 

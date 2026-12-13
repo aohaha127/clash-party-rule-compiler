@@ -9,13 +9,12 @@ import re
 
 import yaml
 
-from build import ROOT, canonical, write_yaml
+from build import ROOT, canonical, write_yaml, NOTICE_FILTER
 from catalog import REGIONS
 
 SUPPORTED = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6", "IP-ASN"}
 NON_HK = [name for name, _, _ in REGIONS if name != "香港节点"]
-STASH_NOTICE_FILTER = (r"剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|"
-                       r"订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告")
+STASH_NOTICE_FILTER = NOTICE_FILTER
 VARIANTS = {"default": "clash-party.yaml", "adblock": "clash-party-adblock.yaml",
             "local": "clash-party-local-services.yaml", "full": "clash-party-full.yaml"}
 
@@ -64,7 +63,8 @@ def loon_groups(groups: list[dict]) -> tuple[list[str], list[str]]:
             pattern = entry.get("filter", ".*")
             if entry.get("exclude-filter"):
                 excluded = entry["exclude-filter"].removeprefix("(?i)")
-                pattern = f"(?i)^(?!.*(?:{excluded})).*$"
+                included = pattern.removeprefix("(?i)")
+                pattern = f"(?i)^(?!.*(?:{excluded}))(?=.*(?:{included})).*$"
             filters.append(f"{filter_name} = NameRegex,机场订阅,FilterKey = {pattern}")
             options = [filter_name, "REJECT"]
         kind = entry["type"]

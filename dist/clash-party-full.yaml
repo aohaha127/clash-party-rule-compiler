@@ -19,6 +19,7 @@ proxy-groups:
   include-all: true
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 自动选择
   type: url-test
   include-all: true
@@ -27,10 +28,11 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Auto.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 非港节点
   type: url-test
   include-all: true
-  exclude-filter: (?i)港|HK|Hong[ _-]?Kong|俄罗斯|俄羅斯|俄国|俄國|莫斯科|圣彼得堡|聖彼得堡|Russia|Moscow|Moskva|Saint[ _-]?Petersburg|Россия|Москва|🇷🇺|(?:^|[^A-Za-z])RU(?:$|[^A-Za-z])
+  exclude-filter: (?i)港|HK|Hong[ _-]?Kong|俄罗斯|俄羅斯|俄国|俄國|莫斯科|圣彼得堡|聖彼得堡|Russia|Moscow|Moskva|Saint[ _-]?Petersburg|Россия|Москва|🇷🇺|(?:^|[^A-Za-z])RU(?:$|[^A-Za-z])|剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -42,6 +44,7 @@ proxy-groups:
   filter: (?i)NF|奈飞|解锁|Netflix|Media
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Netflix.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 香港节点
   type: url-test
   include-all: true
@@ -51,6 +54,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Hong_Kong.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 台湾节点
   type: url-test
   include-all: true
@@ -60,6 +64,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Taiwan.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 狮城节点
   type: url-test
   include-all: true
@@ -69,6 +74,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Singapore.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 日本节点
   type: url-test
   include-all: true
@@ -78,6 +84,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Japan.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 美国节点
   type: url-test
   include-all: true
@@ -87,6 +94,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 韩国节点
   type: url-test
   include-all: true
@@ -96,6 +104,7 @@ proxy-groups:
   tolerance: 50
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png
   empty-fallback: REJECT
+  exclude-filter: (?i)剩余流量|剩餘流量|套餐到期|到期时间|到期時間|流量重置|下次重置|订阅到期|訂閱到期|到期|截止|有效期|官网|官網|公告
 - name: 漏网之鱼
   type: select
   icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Final.png

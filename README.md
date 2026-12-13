@@ -116,3 +116,7 @@ Loon：下载一个 `.conf`，将 `[Remote Proxy]` 中 `https://example.invalid/
 ### Windows 钉钉直连
 
 全部 Clash Party 版本优先使用 `PROCESS-NAME,DingTalk.exe,DIRECT`，使已识别的钉钉进程连接（包括 Google 域名请求）直连；需要内核能够识别进程。该规则只改变出口，不阻止应用的数据采集。Stash/Loon 的 iOS 导出省略 Windows 进程规则，无法提供同等的按应用直连功能。每日编译会保留。
+
+### Clash Party 提示节点过滤
+
+四个 Clash Party 版本的手动切换、自动选择、地区、非港及奈飞节点组统一通过 `exclude-filter` 排除剩余流量、到期、截止、官网、公告等提示节点。非港组仍排除香港和俄罗斯，地区筛选保持不变；Stash 和 Loon 导出使用同一词表。更新远程覆写并重载配置后生效，已选中的提示节点建议手动切换到真实节点。每日编译保留。
