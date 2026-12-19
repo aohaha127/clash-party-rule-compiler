@@ -1,5 +1,5 @@
 # Derived from ACL4SSR/ACL4SSR; CC-BY-SA-4.0
-# Commit: 01a41f92463f6386676138b85c161e7998c0c495; source: Clash/Ruleset/AI.list; curated and deduplicated
+# Commit: 5ff7653a9d5e55a5fce775387d4b647812b69e2d; source: Clash/Ruleset/AI.list; curated and deduplicated
 # iOS portable export; process rules omitted.
 payload:
 - DOMAIN,aistudio.google.com
