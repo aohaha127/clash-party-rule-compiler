@@ -1,6 +1,6 @@
 # ACL4SSR 补充与冲突报告
 
-上游：ACL4SSR/ACL4SSR @ `5ff7653a9d5e55a5fce775387d4b647812b69e2d`。
+上游：ACL4SSR/ACL4SSR @ `c694e7b496ca51997f465469b294d3894a777283`。
 
 完全重复保留先匹配的规则；补充规则已被同策略后缀覆盖时省略。拦截策略优先。
 原 blackmatrix7 统计见 conflicts.md；合并后统计见本报告及 build-info.json。
