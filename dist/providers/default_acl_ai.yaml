@@ -1,5 +1,5 @@
 # Derived from ACL4SSR/ACL4SSR; CC-BY-SA-4.0
-# Commit: c694e7b496ca51997f465469b294d3894a777283; source: Clash/Ruleset/AI.list; curated and deduplicated
+# Commit: a901ebd628df86146e4cea79a458b13c1c824843; source: Clash/Ruleset/AI.list; curated and deduplicated
 payload:
 - DOMAIN,aistudio.google.com
 - DOMAIN,api.githubcopilot.com
